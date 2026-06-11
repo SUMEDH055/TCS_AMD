@@ -1,0 +1,16 @@
+[project]
+name = "tcs-amd-hackthon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "crewai[litellm]>=1.14.3",
+    "openai>=2.41.0",
+    "sentence-transformers>=5.5.1",
+    "mcp>=1.2.0",
+]
+
+[tool.pyright]
+extraPaths = ["."]
+
